@@ -14,6 +14,11 @@ export default function () {
       html.link(attr.rel("stylesheet"), attr.href("/styles.css")),
       html.script(attr.type("module"), attr.src("/script.js")),
       html.title(text("html to handcraft conversion tool")),
+      html.link(
+        attr.href("data:image/x-icon;,"),
+        attr.rel("shortcut icon"),
+        attr.type("image/x-icon"),
+      ),
     ),
     html.body(
       html.main(
