@@ -24,7 +24,7 @@ export default async function (
     result += children.join("");
   }
 
-  const command = new Deno.Command("deno", {
+  const command = new Deno.Command(Deno.execPath(), {
     args: [
       "fmt",
       "--ext=ts",
